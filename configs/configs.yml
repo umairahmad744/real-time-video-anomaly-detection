@@ -1,0 +1,14 @@
+video:
+  source: "demos/demo_video.mp4"
+  frame_rate: 15
+
+detection:
+  model: "yolov8n"
+  confidence_threshold: 0.4
+
+temporal:
+  window_size: 16
+
+events:
+  loitering_threshold_seconds: 10
+  crowd_density_threshold: 8
